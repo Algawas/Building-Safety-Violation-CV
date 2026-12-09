@@ -53,7 +53,7 @@ For each photo the system gives the **class** and a **confidence %**.
 | **Wikimedia Commons** | `normal` photos, under free licenses | 57 |
 | **Total** | | **168** |
 
-Roboflow uses 12 class names, and several mean the same thing. so groups them into 3 violation classes, together with the `normal` photos, and puts each class in its own folder under `data/inspection/`:
+Roboflow uses 12 class names, and several mean the same thing, so we group them into 3 violation classes, together with the `normal` photos, and put each class in its own folder under `data/inspection/`:
 
 | Class | Roboflow class names | Photos |
 |---|---|---|
@@ -101,7 +101,7 @@ Roboflow uses 12 class names, and several mean the same thing. so groups them in
 
 ```mermaid
 flowchart LR
-    A[Roboflow photos<br>111 violations] --> \<br>group classes, one folder per class]
+    A[Roboflow photos<br>111 violations] --> C[Prepare data<br>group classes, one folder per class]
     B[Wikimedia photos<br>57 normal] --> C
     C --> D[Split 70/15/15]
     D --> E[Preprocess + augment]
