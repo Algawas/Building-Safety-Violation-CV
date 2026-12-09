@@ -141,7 +141,7 @@ In safety inspection, **Recall on the violation classes matters most**: a missed
 
 **Results on the test set (26 photos):**
 
-| Model | Accuracy | Precision | Recall | Macro F1 | Time / photo (ms) | Size (MB) |
+| Model | Accuracy | Precision | Recall | Macro F1  | Time / photo (ms) | Size (MB) |
 |---|---|---|---|---|---|---|
 | **ResNet18 fine-tuned (8 epochs, lr=0.0001)** | **0.923** | **0.933** | **0.906** | **0.912** | 14.97 | 42.64 |
 | EfficientNet-B0 (frozen) | 0.846 | 0.804 | 0.788 | 0.785 | 16.42 | 15.31 |
